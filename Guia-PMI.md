@@ -8,7 +8,7 @@
 - Jugadoras (hija de persona)
 - Árbitros (hija de persona)
 
-# En el controlador:
+# En el controlador
  ##  Controlador-Jugadoras
   ### Este controlador tendrá acceso al arreglo de jugadoras y al hashmap de equipos. 
 * 	 Cargar al arreglo una jugadora
@@ -19,7 +19,7 @@
 * 	 Devolver jugadora con más expulsiones
 * 	 Devolver cant. de jugadoras por posición.
 
-##  Controlador-Árbitros:
+##  Controlador-Árbitros
   ### Este controlador tendrá acceso a la lista de árbitros.
 * 	 Cargar a la lista un árbitro
 * 	 Eliminar de la lista un árbitro
