@@ -10,9 +10,9 @@
 
 # En el controlador
  ##  Controlador-Jugadoras
-  ### Este controlador tendrá acceso al arreglo de jugadoras y al hashmap de equipos. 
-* 	 Cargar al arreglo una jugadora
-* 	 Eliminar del arreglo una jugadora
+  ### Este controlador tendrá acceso a la lista de jugadoras y al hashmap de equipos. 
+* 	 Cargar a la lista una jugadora
+* 	 Eliminar de la lista una jugadora
 * 	 Modificar informacion de una jugadora
 * 	 Devolver cant. de jugadoras en un equipo
 * 	 Devolver jugadoras que superen una cierta cant. de goles
@@ -47,10 +47,11 @@
  ###  Mostrar mensajes claros para 
 * 	 Comunicar el error
 * 	 Como se resuelve
+*        Verificar que la lista de jugadoras no se pase de 70 o que no sea menos de 50 (por equipo)
 
 
 # En el main
-*  Arreglo de jugadoras (cant máx 70)
+*  Lista de jugadoras
 *  Lista de árbitros (es dinámica, un ArrayList)
 *  Hashmap para los equipos (ya tienen los nombres cargados)
 
