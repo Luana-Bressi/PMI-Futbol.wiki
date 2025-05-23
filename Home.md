@@ -45,9 +45,9 @@
 # Manejo de errores
  ####  Es un tema que todavía no se del todo bien, pero
  ###  Mostrar mensajes claros para 
-* 	 Comunicar el error
-* 	 Como se resuelve
-*        Verificar que la lista de jugadoras no se pase de 70 o que no sea menos de 50 (por equipo)
+* Comunicar el error
+* Como se resuelve
+* Verificar que la lista de jugadoras no se pase de 70 o que no sea menos de 50 (por equipo)
 
 
 # En el main
