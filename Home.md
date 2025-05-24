@@ -57,3 +57,4 @@
 
 # Abreviaturas
 * Btt = boton
+* Lbl = label (Etiqueta)
