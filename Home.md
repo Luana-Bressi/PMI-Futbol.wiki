@@ -55,3 +55,5 @@
 *  Lista de árbitros (es dinámica, un ArrayList)
 *  Hashmap para los equipos (ya tienen los nombres cargados)
 
+# Abreviaturas
+* Btt = boton
